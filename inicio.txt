@@ -1,0 +1,14 @@
+# Compilar
+javac anotaciones/*.java *.java
+
+# Ejecutar
+java Main
+
+# Documentación para Usuario
+Usuario
+
+# Documentación para ArrayList
+java.util.ArrayList
+
+# Documentación para HashMap
+java.util.HashMap
